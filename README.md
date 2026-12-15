@@ -1,2 +1,2 @@
-# active-directory-and-authentication
+# active-directory
 A collection of scripts for performing various tasks in Active Directory
