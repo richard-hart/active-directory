@@ -1,0 +1,13 @@
+
+# Use Repadmin.exe to check if domain controllers are replicating
+
+# Run in an elevated command prompt:
+
+Repadmin /replsummary * > c:\temp\repadmin_replsummary.txt
+Repadmin /showrepl * > c:\temp\repadmin_showrepl.txt
+
+# This forces the Knowledge Consistency Checker (KCC) on targeted Active Directory domain controllers to immediately recalculate their inbound replication topology instead of waiting for the default 15-minute cycle:
+repadmin /kcc
+
+# This forces immediate Active Directory replication across all naming contexts and sites, pushing changes outward from the target domain controller:
+repadmin /syncall /AdeP
