@@ -1,0 +1,9 @@
+
+# Run the following from a command prompt:
+netdom query fsmo
+
+# Run the following from a PowerShell session to get the current DomainNamingMaster and SchemaMaster role holders:
+Get-ADForest | select DomainNamingMaster, SchemaMaster | format-list
+
+# Run the following from a PowerShell session to get the current PDCEmulator,RIDMaster and InfrastructureMaster role holders:
+Get-ADDomain | select PDCEmulator,RIDMaster,InfrastructureMaster | format-list
